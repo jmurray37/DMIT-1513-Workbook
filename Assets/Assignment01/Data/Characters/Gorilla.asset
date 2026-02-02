@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b3c7c54f91a4c2b44abc8824ef7141ce, type: 3}
+  m_Name: Gorilla
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterSO
+  characterName: Gorilla
+  characterSprite: {fileID: 21300000, guid: eca112c40a56b2143aa7bb105fbec515, type: 3}
+  prefab: {fileID: 919132149155446097, guid: 1c5f11f90a3ff984da3a21b924b17cf6, type: 3}
+  cameraIndex: 3
